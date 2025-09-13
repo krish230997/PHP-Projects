@@ -1,0 +1,18 @@
+<?php
+$cookie_name = "user";
+$cookie_value = "krish";
+setcookie($cookie_name, $cookie_value, time() + (60), "/"); // 86400 = 1 day
+?>
+
+<?php
+if(!isset($_COOKIE[$cookie_name])) {
+    echo "Cookie named '" . $cookie_name . "' is not set!";
+} else {
+    echo "Cookie '" . $cookie_name . "' is set!<br>";
+    echo "Value is: " . $_COOKIE[$cookie_name];
+}
+?>
+
+<?php
+setcookie("user", "", time() - 3600);
+?>

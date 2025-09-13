@@ -1,0 +1,11 @@
+<?php
+
+$x=array(12,3,5,1);
+
+sort($x);
+
+foreach($x as $i)
+{
+	echo $i;
+}
+?>

@@ -1,0 +1,14 @@
+<?php
+session_start();
+
+if(empty($_SESSION['username']))
+{
+	echo "<script>alert('You need to Login');window.location.href='LoginForm.php';</script>";
+}
+
+
+$username=$_SESSION['username'];
+
+echo "Hello ".$username;
+
+?>
